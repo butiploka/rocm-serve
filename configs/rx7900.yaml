@@ -1,0 +1,17 @@
+# ROCm Serve — RX 7900 XTX consumer settings
+model:
+  default_dtype: fp16
+  max_model_len: 2048
+  tensor_parallel: 1
+
+serving:
+  max_batch_size: 4
+  max_wait_ms: 100
+  kv_cache_dtype: fp16
+  kv_cache_size_gb: 20
+
+rocm:
+  gpu_arch: gfx1100
+  hipblaslt_enabled: false
+  flash_attention: false
+  memory_fraction: 0.80

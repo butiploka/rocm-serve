@@ -1,0 +1,17 @@
+# ROCm Serve — MI250X optimized settings
+model:
+  default_dtype: fp16
+  max_model_len: 4096
+  tensor_parallel: 2
+
+serving:
+  max_batch_size: 8
+  max_wait_ms: 50
+  kv_cache_dtype: fp16
+  kv_cache_size_gb: 32
+
+rocm:
+  gpu_arch: gfx90a
+  hipblaslt_enabled: true
+  flash_attention: true
+  memory_fraction: 0.85

@@ -1,0 +1,11 @@
+torch>=2.1.0
+transformers>=4.38.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+accelerate>=0.27.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+bitsandbytes>=0.43.0;platform_system!="Windows"
+prometheus-client>=0.20.0
+pyyaml>=6.0

@@ -1,0 +1,17 @@
+# ROCm Serve — MI300X optimized settings
+model:
+  default_dtype: bf16
+  max_model_len: 8192
+  tensor_parallel: 1
+
+serving:
+  max_batch_size: 16
+  max_wait_ms: 20
+  kv_cache_dtype: fp16
+  kv_cache_size_gb: 80
+
+rocm:
+  gpu_arch: gfx942
+  hipblaslt_enabled: true
+  flash_attention: true
+  memory_fraction: 0.90
